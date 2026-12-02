@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Affinity source files & exported 3D assets
+*.af
+*.afdesign
+*.afphoto
+*.afpub
+*_export/
+*_3d/
+*.blend
+*.blend[0-9]
+*.fbx
+*.obj
+*.mtl
+*.glb
+*.gltf
+textures/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
